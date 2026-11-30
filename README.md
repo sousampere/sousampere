@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://gaspardtourdiat.fr">
-    <img src="https://github.com/sousampere/sousampere/blob/main/github-banner-2.png?raw=true" alt="banner" />
+    <img src="https://github.com/sousampere/sousampere/blob/main/github_banner.png?raw=true" alt="banner" />
   </a>
 </p>
 
