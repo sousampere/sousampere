@@ -23,6 +23,7 @@
 
 <h2 align="left">My favourite projects 🔥</h2>
 
+ - [42_Transcendence](https://github.com/sousampere/42_transcendence)
  - [42 RAG](https://github.com/sousampere/42_RAG_2.0)
  - [42 Pac-Man](https://github.com/sousampere/42_pacman)
  - [42 Agent Smith](https://github.com/sousampere/42_agent_smith)
@@ -41,7 +42,6 @@
 
  - [GaspardTourdiat.FR](https://github.com/sousampere/gaspardtourdiat.fr)
 
- - [Transcendance 🚀](https://github.com/Nolhan-B/ft_transcendence)
 
 ###
 
@@ -54,6 +54,7 @@
 
 |Name|Description|Language|Date|
 |---|---|---|---|
+|[42_Transcendence](https://github.com/sousampere/42_transcendence)|Dockerized multiplayer Uno game|C++|2026-11|
 |[TAP](https://github.com/sousampere/42_TAP)|Small multiplayer game based on a home-made client-server communication under the "42 RFC" protocol|C++|2026-09|
 |[Agent Smith](https://github.com/sousampere/42_agent_smith)|Realizing different benchmarks on different LLMs|Python|2026-07|
 |[Inception](https://github.com/sousampere/42_inception)|Manage multiple docker containers to create a wordpress website|Docker|2026-07|
