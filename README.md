@@ -41,8 +41,6 @@
 
  - [GaspardTourdiat.FR](https://github.com/sousampere/gaspardtourdiat.fr)
 
- - [Libftpp](https://github.com/sousampere/42_libftpp)
-
  - [Transcendance 🚀](https://github.com/Nolhan-B/ft_transcendence)
 
 ###
