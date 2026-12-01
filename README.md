@@ -29,7 +29,7 @@
 
 <div align="center">
 
-![42Mulhouse](https://github.com/sousampere/42_pacman/blob/main/assets/readme_assets/in-game.gif?raw=true)
+![Preview](https://github.com/sousampere/42_pacman/blob/main/assets/readme_assets/in-game.gif?raw=true)
 
 </div>
 
