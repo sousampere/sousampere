@@ -13,7 +13,7 @@
 
 ###
 
-<h2 align="left">Hell there 👋</h2>
+<h2 align="left">Hello there 👋</h2>
 
 ###
 
