@@ -54,6 +54,7 @@
 
 |Name|Description|Language|Date|
 |---|---|---|---|
+|[Snow-crash](https://github.com/sousampere/42_snow-crash)|Cybersecurity CTF: exploit vulnerabilities to find flags and log in as other users on the machine|Python|2026-12|
 |[Transcendence](https://github.com/sousampere/42_transcendence)|Dockerized multiplayer Uno game|TypeScript, React, Docker|2026-11|
 |[TAP](https://github.com/sousampere/42_TAP)|Small multiplayer game based on a home-made client-server communication under the "42 RFC" protocol|C++|2026-09|
 |[Agent Smith](https://github.com/sousampere/42_agent_smith)|Realizing different benchmarks on different LLMs|Python|2026-07|
